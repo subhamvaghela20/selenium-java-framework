@@ -12,7 +12,7 @@ public class LoginTest extends BaseTest {
     @Test
     public void verifyinvalidLogin() {
 
-        setup();
+        
 
         LoginPage loginPage = new LoginPage(driver);
         loginPage.login("siddharaj1.vaghela@magentoconnect.us",
@@ -21,12 +21,11 @@ public class LoginTest extends BaseTest {
                 String title = driver.getTitle();
 
                 Assert.assertEquals(title,"Make Time Count");
-                tearDown();
+               
     }
 
     @Test
     public void verifyvalidLogin() {
-        setup();
 
         LoginPage loginPage = new LoginPage(driver);
         loginPage.login("siddharaj.vaghela@magentoconnect.us",
@@ -35,7 +34,7 @@ public class LoginTest extends BaseTest {
                 String title = driver.getTitle();
 
                 Assert.assertEquals(title, "Make Time Count");
-                tearDown();
+             
     }
 
     // This is a main method without TestNG framework, you can run this to test the login functionality without TestNG
